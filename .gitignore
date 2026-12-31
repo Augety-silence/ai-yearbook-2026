@@ -1,0 +1,11 @@
+.DS_Store
+*.docx
+*.pdf
+*.zip
+*.dat
+*.mp3
+*.m4a
+*.mp4
+conversations*.json
+conversation_summaries.json
+node_modules/
